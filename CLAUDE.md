@@ -15,12 +15,14 @@ en het leidende document voor de structuur van al zijn repo's.
 - Huidige topic-repo's:
   - [Navigation](https://github.com/Arjen-Geluk/Navigation) — zeilen &
     navigatie: vaargebieden, getijkaart, wedstrijdberekeningen.
+  - [tailoring](https://github.com/Arjen-Geluk/tailoring) — tailoring: vergelijking van
+    industriële naaimachines en overlocks.
   - Nog te maken: brommer-reizen, techniek & industrie, software & scripts.
 
 ## Rubrieken op de landingspagina
 
-Vast houden aan deze vier categorieën (sectie-titels in `index.html`):
-Zeilen & navigatie, Brommer-reizen, Techniek & industrie, Software & scripts.
+Vast houden aan deze vijf categorieën (sectie-titels in `index.html`):
+Zeilen & navigatie, Brommer-reizen, Tailoring, Techniek & industrie, Software & scripts.
 Elke categorie is een `<section class="paneel">` met een `h2`. Een categorie
 zonder projecten krijgt een `<div class="leeg">` i.p.v. een kaart. Zodra een
 topic-repo een werkende GitHub Pages-site heeft, komt er een `<a class="kaart">`
