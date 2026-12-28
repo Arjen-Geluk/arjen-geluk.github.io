@@ -15,9 +15,12 @@ en het leidende document voor de structuur van al zijn repo's.
 - Huidige topic-repo's:
   - [Navigation](https://github.com/Arjen-Geluk/Navigation) — zeilen &
     navigatie: vaargebieden, getijkaart, wedstrijdberekeningen.
+  - [brommer-reizen](https://github.com/Arjen-Geluk/brommer-reizen) — brommer-reizen: paklijst.
+  - [brommer-onderhoud](https://github.com/Arjen-Geluk/brommer-onderhoud) — brommer-reizen: tankbeurten,
+    verbruik, onderhoud en mijlpalen.
   - [tailoring](https://github.com/Arjen-Geluk/tailoring) — tailoring: vergelijking van
     industriële naaimachines en overlocks.
-  - Nog te maken: brommer-reizen, techniek & industrie, software & scripts.
+  - Nog te maken: techniek & industrie, software & scripts.
 
 ## Rubrieken op de landingspagina
 
